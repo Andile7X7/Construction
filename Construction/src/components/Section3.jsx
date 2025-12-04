@@ -7,8 +7,8 @@ function Section3(){
         <div className={styles.Wrapper}>
             <div className={styles.div1}>
                 <div className={styles.Heading}>
-                    <h2>End To End Service, <br/> for all your needs</h2>
-                    <button id={styles.button}>Get in touch ↗</button>
+                    <p>End To End Service, <br/> for all your needs</p>
+                    <button id={styles.button1}>Get in touch ↗</button>
                 </div>
                 <div className={styles.panelWrapper}>
                         <div className={styles.panel1}>

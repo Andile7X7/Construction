@@ -18,12 +18,23 @@
     height: 15vh;
     margin: 15% auto 0% auto;
 }
-#button{
+.Heading p{
+    text-align: left;
+    font-size: larger;
+    font-weight: 600;
+    margin-left: 2% ;
+}
+#button1{
     border: none;
     background-color: rgb(172, 80, 46) ;
     border-radius: 1rem;
     padding: 2%;
+    width: 50%;
+    margin: 0;
+    margin-left: 2%;
+    margin-bottom: 2%;
     color: #fff;
+    box-sizing: border-box;
 }
 .panelWrapper{
     width: 70%;
