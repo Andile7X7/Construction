@@ -1,0 +1,53 @@
+.gallery {
+  width: 90%;
+  overflow: hidden;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+}
+
+.galleryTrack {
+  display: flex;
+  width: max-content;
+  animation: scrollX 30s linear infinite;
+}
+
+.galleryTrack img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 8px;
+}
+
+@keyframes scrollX {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.RotatingText{
+    margin: 5% auto;
+    /* border: 2px solid black; */
+    width: 25vh;
+    /* padding: 1%; */
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    border-radius: 0.5rem;
+    align-items: center;
+    font-weight: 600;
+}
+.Text{
+    grid-area: 1/2/2/3;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5rem;
+    background-color: rgb(172, 80, 46);
+}
+.StaticText{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* .StaticText p{
+    font-size: x-large;
+} */

@@ -1,0 +1,56 @@
+#Form{
+    width: 60%;
+    border: none;
+    outline: none;
+    
+}
+.Wrapper{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+#Form input{
+    margin: 5% auto 5% auto;
+    border: none;
+    border-bottom: 1px solid rgb(172, 80, 46);
+    width: 100%;
+}
+label{
+    margin-top: 2%;
+}
+input:focus {
+
+  outline: none;            /* remove default browser outline */
+  background-color: rgb(238, 193, 176); /* light background when focused */
+}
+option:focus{
+     outline: none;            /* remove default browser outline */
+  background-color: rgb(238, 193, 176); /* light background when focused */ 
+
+}
+button{
+    width: 60%;
+    margin-top: 7%;
+    border: none;
+    background-color: rrgb(238, 193, 176);
+    color: white;
+    padding: 1%;
+    border-radius: 0.5rem;
+}
+@media (min-width:700px) {
+    button{
+    width: 100%;
+    margin-top: 7%;
+    border: none;
+    background-color: rgb(172, 80, 46);
+    color: white;
+    padding: 1%;
+    border-radius: 0.5rem;
+}
+    
+}
+
+/* form input{
+    border: none;
+    border-bottom: 1px solid rgb(172, 80, 46);
+} */

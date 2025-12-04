@@ -1,0 +1,96 @@
+
+.Hero{
+    width: 100%;
+
+    height:clamp(50px, 8vh, 15vh);
+    padding: 1%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+.Image{
+    width: 30%;
+    height: 100%;
+    background-image: url("../assets/1061-logo-1713383225.412color-F97306.svg");
+    display: flex;
+    align-items: center;
+
+    
+}
+.Image img{
+    width: 30%;
+    height: 100%;
+
+}
+.Nav{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(1,1fr);
+}
+.Contact{
+    padding: 1%;
+    background-color:  rgb(172, 80, 46);
+    color: #fff;
+    border-radius: 0.5rem;
+}
+#Link1{
+    grid-area: 1/1/2/2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Link2{
+    grid-area: 1/2/2/3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Link3{
+    grid-area: 1/3/2/4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media(min-width:500px) and (max-width:800px){
+    .Nav{
+        width: 50%;
+    }
+}
+@media(min-width:801px) and (max-width:3000px){
+    .Nav{
+        width: 40%;
+    }
+}
+@media (max-width:505px){
+.Hero{
+    width: 100%;
+
+    /* height:clamp(50px, 8vh, 20vh); */
+    height: fit-content;
+    padding: 1%;
+    box-sizing: border-box;
+    display: block;
+}
+.Image{
+    width: 50%;
+    height: 30%;
+    background-image: url("../assets/1061-logo-1713383225.412color-F97306.svg");
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    margin: 0 auto;
+
+    
+}
+/* .Image img{
+    width: 10%;
+} */
+.Contact{
+    margin: 2% auto;
+    width: fit-content;
+}
+}

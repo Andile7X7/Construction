@@ -1,0 +1,25 @@
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+  font-size: 5rem;
+  text-align: center;
+}
+@media(min-width:400px) and (max-width:800px){
+  .text-type{
+      font-size: 3rem;
+  }
+}
+@media (max-width:395px){
+  .text-type{
+      font-size: 1.5rem;
+  }
+}
+.text-type__cursor {
+  margin-left: 0.25rem;
+  display: inline-block;
+  opacity: 1;
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}
